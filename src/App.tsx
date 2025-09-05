@@ -1,14 +1,18 @@
-import './App.css'
-import About from './components/LessonOne/About'
-import Welcome from './components/LessonOne/Welcome'
+import Article from "./components/LessonThree/Article";
+import HelloUser from "./components/LessonThree/HelloUser";
+import Product from "./components/LessonThree/Product";
 
 function App() {
   return (
     <>
-    <Welcome />
-    <About />
+      <HelloUser name="Юлія" />
+      <Product name="Ноутбук" price={25000} />
+      <Article 
+        title="Мій перший пост" 
+        content="Сьогодні я почала вчити React і це дуже цікаво 🚀" 
+      />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
